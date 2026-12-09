@@ -2,7 +2,7 @@
 
 ### Senior Frontend / Full-Stack Lead | React.js | Microfrontend Architecture | Technical Leadership
 
-Full-stack engineer with **8+ years of experience** building scalable web applications across frontend and backend technologies. I focus on React.js development, modular frontend architecture, reusable UI systems, engineering quality, and mentoring developers.
+Full-stack engineer with **10+ years of experience** building scalable web applications across frontend and backend technologies. I focus on React.js development, modular frontend architecture, reusable UI systems, engineering quality, and mentoring developers.
 
 Currently at **MSBC Group**, leading a team of 7 junior developers and working on multiple projects involving React.js, Vite, microfrontend architecture, Docker, and Kubernetes-based deployment workflows.
 
